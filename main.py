@@ -1,11 +1,25 @@
-def welcome():
+# def welcome():
 
-    print("welcome to python")
-    print("i am learning python with git and github")
+#     print("welcome to python")
+#     print("i am learning python with git and github")
 
-print("before function")
+# print("before function")
 
-welcome()
+# welcome()
 
-print("after  function")
+# print("after  function")
 
+# * CREATING CALCULATOR FUNCTION 
+
+def add():
+    print(10 + 20)
+
+def subtract():
+    print(10 - 20)
+
+def multiply():
+    print(10 * 20)
+
+add()
+subtract()
+multiply()
