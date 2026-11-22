@@ -4,5 +4,3 @@ def welcome():
     print("i am learning python with git and github")
 
 welcome()
-
-welcome()
