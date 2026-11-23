@@ -20,3 +20,11 @@ def student(name, age, course, city, college):
     print("My college is", college)
 
 student("Jay", 19, "AI and ML", "Deesa", "Gokul University")
+
+# ! DEFAULT ARGUMENT
+
+def greet(name="Guest"):
+    print("Welcome", name)
+
+greet()
+greet("Jay")
