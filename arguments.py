@@ -28,3 +28,13 @@ def greet(name="Guest"):
 
 greet()
 greet("Jay")
+
+# ? COMBINING ALL THE ARGUMENTS 
+
+def student(name, age, city="ahmedabad"):
+    print("My name is", name)
+    print("My age is", age)
+    print("My city is", city)
+
+student("jay",19, "mumbai")
+student("jay",19)
