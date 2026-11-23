@@ -9,3 +9,14 @@ def introduce(name, age):
     print("My age is", age)
 
 introduce("jay", 19)
+
+# ! KEYWORD ARGUMENT 
+
+def student(name, age, course, city, college):
+    print("My name is", name)
+    print("My age is", age)
+    print("My course is", course)
+    print("My city is", city)
+    print("My college is", college)
+
+student("Jay", 19, "AI and ML", "Deesa", "Gokul University")
