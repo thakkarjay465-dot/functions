@@ -31,3 +31,9 @@ def calculate(a,b):
     
 result = calculate(10, 20)
 print(result)
+
+def addition(*args):
+    return sum(args)
+
+result = addition(1,2,3,4,5)
+print(result)  
